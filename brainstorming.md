@@ -6,9 +6,9 @@ Her kan vi legge inn nye ideer til cases for mobilapper i tillegg til de som har
 
 Vise badetemperaturer basert på observasjoner og prognoser
 
-Kontakt: Havvarselprosjektet v/ Martin Sætra
-Primære datakilder: frost-in2000.met.no, Oceanforecast
-Sekundære datakilder: Locationforecast, Nowcast
+* Kontakt: Havvarselprosjektet v/ Martin Sætra
+* Primære datakilder: frost-in2000.met.no, Oceanforecast
+* Sekundære datakilder: Locationforecast, Nowcast
 
 Hensikten med samarbeidet mellom Havvarsel-prosjektet og [IN2000](​
 https://www.uio.no/studier/emner/matnat/ifi/IN2000/​) er å gi studentgruppene
@@ -38,17 +38,17 @@ derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige
 
 Bruk av drivbanesimuleringer for å lokalisere folk i sjøen ved redningsulykker.
 
-Kontakt: Vegard Bønes
-Primære datakilder: Drifty
-Sekundære datakilder: Oceanforecast
+* Kontakt: Vegard Bønes
+* Primære datakilder: Drifty
+* Sekundære datakilder: Oceanforecast
 
 ## Farevarsler
 
 Hente CAP-varsler fra MET og vise farenivå
 
-Kontakt: Helen?
-Primære datakilder: MetAlerts
-Sekundære datakilder: Oceanforecast
+* Kontakt: Helen?
+* Primære datakilder: MetAlerts
+* Sekundære datakilder: Oceanforecast
 
 
 
