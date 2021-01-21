@@ -34,15 +34,21 @@ badetemperaturer (for allmennheten) i IN2000. Etterfølgende semestre ønsker vi
 derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige) og
 “Demonstrator II” – fiskefarmer (for industrien).
 
-## "Mann Overbord"
+## Drivbanemodeller
 
-Bruk av drivbanesimuleringer for å lokalisere folk i sjøen ved redningsulykker.
-
-Drifty kan også brukes til å simulere drivbaner til oljeutslipp eller store skip i havsnød
+Bruk av drivbanesimuleringer for fx å lokalisere folk i sjøen ved redningsulykker, eller
+å simulere drivbaner til oljeutslipp eller store skip i havsnød.
 
 * Kontakt: Vegard Bønes
 * Primære datakilder: Drifty
 * Sekundære datakilder: Oceanforecast
+
+Outputformat er enten bilder eller NetCDF-filer. Sistnevnte krever libnetcdf så vanskelig å parse disse under Kotlin.
+
+Kilder:
+
+- <https://beta.drifty.met.no/>
+- <https://opendrift.github.io/>
 
 ## Farevarsler
 
