@@ -38,6 +38,8 @@ derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige
 
 Bruk av drivbanesimuleringer for å lokalisere folk i sjøen ved redningsulykker.
 
+Drifty kan også brukes til å simulere drivbaner til oljeutslipp eller store skip i havsnød
+
 * Kontakt: Vegard Bønes
 * Primære datakilder: Drifty
 * Sekundære datakilder: Oceanforecast
