@@ -43,7 +43,8 @@ Bruk av drivbanesimuleringer for fx å lokalisere folk i sjøen ved redningsulyk
 * Primære datakilder: Drifty
 * Sekundære datakilder: Oceanforecast
 
-Outputformat er enten bilder eller NetCDF-filer. Sistnevnte krever libnetcdf så vanskelig å parse disse under Kotlin.
+Outputformat er enten bilder eller NetCDF-filer. For sistnevnte må man i Kotlin bruke
+et [Java-bibliotek](https://www.unidata.ucar.edu/software/netcdf-java/) fra Unidata.
 
 Kilder:
 
