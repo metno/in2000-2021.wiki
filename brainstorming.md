@@ -11,7 +11,8 @@ Vise badetemperaturer basert på observasjoner og prognoser
 * Sekundære datakilder: Locationforecast, Nowcast
 
 Hensikten med samarbeidet mellom Havvarsel-prosjektet og 
-[IN2000](​https://www.uio.no/studier/emner/matnat/ifi/IN2000/​) er å gi studentgruppene
+[IN](​https://www.uio.no/studier/emner/matnat/ifi/IN2000/​) 
+er å gi studentgruppene
 tilgang på nye typer observasjoner og varsler, samt tilgang til relevante
 personer og grupper blant prosjektet sine interessenter. Prosjektet nyter godt
 av samarbeidet ved at det lages en rekke prototyper på mobilapplikasjoner som
