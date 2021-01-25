@@ -1,6 +1,8 @@
 # Drodling om mulige cases
 
-Her kan vi legge inn nye ideer til cases for mobilapper i tillegg til de som har vært brukt før.
+Her kan vi legge inn nye ideer til cases for mobilapper til 
+[IN2000](https://www.uio.no/studier/emner/matnat/ifi/IN2000/),
+i tillegg til de som har vært brukt før.
 
 ## Badetemperaturer
 
@@ -10,9 +12,7 @@ Vise badetemperaturer basert på observasjoner og prognoser
 * Primære datakilder: frost-in2000.met.no, Oceanforecast
 * Sekundære datakilder: Locationforecast, Nowcast
 
-Hensikten med samarbeidet mellom Havvarsel-prosjektet og 
-[IN](​https://www.uio.no/studier/emner/matnat/ifi/IN2000/​) 
-er å gi studentgruppene
+Hensikten med samarbeidet mellom Havvarsel-prosjektet og IN2000 er å gi studentgruppene
 tilgang på nye typer observasjoner og varsler, samt tilgang til relevante
 personer og grupper blant prosjektet sine interessenter. Prosjektet nyter godt
 av samarbeidet ved at det lages en rekke prototyper på mobilapplikasjoner som
