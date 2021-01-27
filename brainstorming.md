@@ -9,7 +9,7 @@ i tillegg til de som har vært brukt før.
 Vise badetemperaturer basert på observasjoner og prognoser
 
 * Kontakt: Havvarselprosjektet v/ Martin Sætra
-* Primære datakilder: frost-in2000.met.no, Oceanforecast
+* Primære datakilder: havvarsel-frost.met.no, Oceanforecast
 * Sekundære datakilder: Locationforecast, Nowcast
 
 Hensikten med samarbeidet mellom Havvarsel-prosjektet og IN2000 er å gi studentgruppene
