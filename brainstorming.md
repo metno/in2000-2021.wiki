@@ -4,7 +4,7 @@ Her kan vi legge inn nye ideer til cases for mobilapper til
 [IN2000](https://www.uio.no/studier/emner/matnat/ifi/IN2000/),
 i tillegg til de som har vært brukt før.
 
-## Badetemperaturer
+## 1. Badetemperaturer
 
 Vise badetemperaturer basert på observasjoner og prognoser
 
@@ -35,7 +35,15 @@ badetemperaturer (for allmennheten) i IN2000. Etterfølgende semestre ønsker vi
 derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige) og
 “Demonstrator II” – fiskefarmer (for industrien).
 
-## Drivbanemodeller
+## 2. Farevarsler
+
+Hente CAP-varsler fra MET og vise farenivå. Historiske varsler kan fremskaffes.
+
+* Kontakt: Helen?
+* Primære datakilder: MetAlerts
+* Sekundære datakilder: Oceanforecast
+
+## 3. "Søk til havs"
 
 Bruk av drivbanesimuleringer for fx å lokalisere folk i sjøen ved redningsulykker, eller
 å simulere drivbaner til oljeutslipp eller store skip i havsnød.
@@ -52,22 +60,33 @@ Kilder:
 - <https://beta.drifty.met.no/>
 - <https://opendrift.github.io/>
 
-## Farevarsler
 
-Hente CAP-varsler fra MET og vise farenivå. Historiske varsler kan fremskaffes.
+## 4. Vektorkart
 
-* Kontakt: Helen?
-* Primære datakilder: MetAlerts
-* Sekundære datakilder: Oceanforecast
-
-## Vektorkart
-
-Lage kart basert på Børges nye prototype
+Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes på Yr.
 
 * Kontakt: Børge Moe
 * Primære datakilder: (link)
 * Sekundære datakilder: Farevarsler? Frost?
 
+## 5. Klima
+
+Tips?
+
+* Kontakt: Louise, Klimaavd
+* Primære datakilder: Frost
+* Sekundære datakilder: ???
+
+## 6. Åpen case
+
+Fritt valg, men må bruke minst én datakilde fra MET.
+
+Eksempler:
+
+- Droneflyving
+- Luftkvalitet
+- Vindvarsel for seiling og windsurfing
+- Bookingberedskap for høyfjellshoteller og badesteder (se på langtidsvarsel og årlig tendens)
 
 
 
