@@ -66,7 +66,8 @@ Lage kart basert på Børges nye prototype
 
 * Kontakt: Børge Moe
 * Primære datakilder: (link)
-* Sekundære datakilder: Farevarsler?
+* Sekundære datakilder: Farevarsler? Frost?
+
 
 
 
