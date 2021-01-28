@@ -54,12 +54,19 @@ Kilder:
 
 ## Farevarsler
 
-Hente CAP-varsler fra MET og vise farenivå
+Hente CAP-varsler fra MET og vise farenivå. Historiske varsler kan fremskaffes.
 
 * Kontakt: Helen?
 * Primære datakilder: MetAlerts
 * Sekundære datakilder: Oceanforecast
 
+## Vektorkart
+
+Lage kart basert på Børges nye prototype
+
+* Kontakt: Børge Moe
+* Primære datakilder: (link)
+* Sekundære datakilder: Farevarsler?
 
 
 
