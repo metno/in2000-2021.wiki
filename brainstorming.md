@@ -66,7 +66,7 @@ Kilder:
 Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes på Yr.
 
 * Kontakt: Børge Moe
-* Primære datakilder: (link)
+* Primære datakilder: <https://gitlab.met.no/yr-maps/maps-frontend-2020/> (intern)
 * Sekundære datakilder: Farevarsler? Frost?
 
 ## 5. Klima
