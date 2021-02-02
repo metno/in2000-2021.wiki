@@ -4,6 +4,8 @@ Her kan vi legge inn nye ideer til cases for mobilapper til
 [IN2000](https://www.uio.no/studier/emner/matnat/ifi/IN2000/),
 i tillegg til de som har vært brukt før.
 
+**Beskrivelser må være ferdige innen fredag 12/2.**
+
 ## 1. Badetemperaturer
 
 Vise badetemperaturer basert på observasjoner og prognoser
@@ -35,25 +37,36 @@ badetemperaturer (for allmennheten) i IN2000. Etterfølgende semestre ønsker vi
 derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige) og
 “Demonstrator II” – fiskefarmer (for industrien).
 
+Mulig demo av Oauth2 mot kommersielle badetemperaturer?
+
 ## 2. Farevarsler
 
 Hente CAP-varsler fra MET og vise farenivå. Historiske varsler kan fremskaffes.
 
 * Kontakt: Helen?
 * Primære datakilder: MetAlerts
-* Sekundære datakilder: Oceanforecast
+* Sekundære datakilder: Oceanforecast, Forestfireindex (levetid?)
+
+Mulige bruksområder:
+
+- skogbrann
+- varsel om dårlig vær
 
 ## 3. "Søk til havs"
 
-Bruk av drivbanesimuleringer for fx å lokalisere folk i sjøen ved redningsulykker, eller
-å simulere drivbaner til oljeutslipp eller store skip i havsnød.
+Bruk av drivbanesimuleringer for ting i havet
 
 * Kontakt: Vegard Bønes
 * Primære datakilder: Drifty
 * Sekundære datakilder: Oceanforecast
 
+Drifty ble bl.a. brukt hefting under Helge Ingstad-forliset. Kan brukers til å lokalisere 
+folk i sjøen ved redningsulykker, eller
+å simulere drivbaner til oljeutslipp eller store skip i havsnød.
+
 Outputformat er enten bilder eller NetCDF-filer. For sistnevnte må man i Kotlin bruke
 et [Java-bibliotek](https://www.unidata.ucar.edu/software/netcdf-java/) fra Unidata.
+Det må testes av IFI at funker under Kotlin.
 
 Kilder:
 
@@ -66,16 +79,28 @@ Kilder:
 Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes på Yr.
 
 * Kontakt: Børge Moe
-* Primære datakilder: <https://gitlab.met.no/yr-maps/maps-frontend-2020/> (intern)
+* Primære datakilder: 
 * Sekundære datakilder: Farevarsler? Frost?
+
+Systemet leverer vektordata på mapbox format (protobuf). Krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer).
+
+Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden. Kanskje også historiske lyndata fra Frost?
+
+Kilder:
+
+- <https://test.openmaps.met.no/maps/> (testserver)
+- <https://gitlab.met.no/yr-maps/maps-frontend-2020/> (intern kodebase)
+
 
 ## 5. Klima
 
-Tips?
+Usikker på konkrete bruksområder, trenger mer input om datasett
 
 * Kontakt: Louise, Klimaavd
 * Primære datakilder: Frost
 * Sekundære datakilder: ???
+
+Mulig showstopper pga skifte til ny versjon av Frost midt i semesteret?
 
 ## 6. Åpen case
 
