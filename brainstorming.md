@@ -73,6 +73,9 @@ Kilder:
 - <https://beta.drifty.met.no/>
 - <https://opendrift.github.io/>
 
+Eksempel:
+
+- <https://rest.drifty.met.no/api/simulation/3a33c845-ad4d-4fef-9097-058dc941ddcb/result>
 
 ## 4. Vektorkart
 
