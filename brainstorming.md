@@ -61,8 +61,9 @@ Bruk av drivbanesimuleringer for ting i havet
 * Sekundære datakilder: Oceanforecast
 
 Drifty ble bl.a. brukt hefting under Helge Ingstad-forliset. Kan brukers til å lokalisere 
-folk i sjøen ved redningsulykker, eller
-å simulere drivbaner til oljeutslipp eller store skip i havsnød.
+folk i sjøen ved redningsulykker, eller å simulere drivbaner til oljeutslipp eller store skip i havsnød.
+
+
 
 Outputformat er enten bilder eller NetCDF-filer. For sistnevnte må man i Kotlin bruke
 et [Java-bibliotek](https://www.unidata.ucar.edu/software/netcdf-java/) fra Unidata.
@@ -76,6 +77,11 @@ Kilder:
 Eksempel:
 
 - <https://rest.drifty.met.no/api/simulation/3a33c845-ad4d-4fef-9097-058dc941ddcb/result>
+
+Programvare:
+
+- ncdump
+
 
 ## 4. Vektorkart
 
