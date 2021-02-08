@@ -63,14 +63,22 @@ Bruk av drivbanesimuleringer for ting i havet
 Drifty ble bl.a. brukt hefting under Helge Ingstad-forliset. Kan brukers til å lokalisere 
 folk i sjøen ved redningsulykker, eller å simulere drivbaner til oljeutslipp eller store skip i havsnød.
 
+Ideer:
+
+- mann som faller ut fra oljeplattform, må hentes opp med helikopter som må flys fra land
+- sende ut skip for å begrense oljeutslipp
+
+
 Outputformat er enten bilder eller NetCDF-filer. For sistnevnte må man i Kotlin bruke
 et [Java-bibliotek](https://www.unidata.ucar.edu/software/netcdf-java/) fra Unidata.
-Det må testes av IFI at funker under Kotlin.
+Det må testes av IFI at funker under Kotlin. 
+Mulig vi kan få til GeoJSON (har dog ikke spesielt god støtte for tid).
 
 Kilder:
 
-- <https://beta.drifty.met.no/>
+- <https://in2000.drifty.met.no/> Basic Auth
 - <https://opendrift.github.io/>
+- Locationforecast, Nowcast, Oceanforecast, MetAlerts
 
 Eksempel:
 
@@ -118,6 +126,3 @@ Eksempler:
 - Klima (Frost, KSS)
 - Vindvarsel for seiling og windsurfing
 - Bookingberedskap for høyfjellshoteller og badesteder (se på langtidsvarsel og årlig tendens)
-
-
-
