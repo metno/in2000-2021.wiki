@@ -63,8 +63,6 @@ Bruk av drivbanesimuleringer for ting i havet
 Drifty ble bl.a. brukt hefting under Helge Ingstad-forliset. Kan brukers til å lokalisere 
 folk i sjøen ved redningsulykker, eller å simulere drivbaner til oljeutslipp eller store skip i havsnød.
 
-
-
 Outputformat er enten bilder eller NetCDF-filer. For sistnevnte må man i Kotlin bruke
 et [Java-bibliotek](https://www.unidata.ucar.edu/software/netcdf-java/) fra Unidata.
 Det må testes av IFI at funker under Kotlin.
@@ -101,17 +99,15 @@ Kilder:
 - <https://gitlab.met.no/yr-maps/maps-frontend-2020/> (intern kodebase)
 
 
-## 5. Klima
+## 5. ~~Klima~~
 
-Usikker på konkrete bruksområder, trenger mer input om datasett
+Utgår som eget case siden Frost må skifte versjon i mai, med mulige kompatibilitetsproblemer som følge.
 
 * Kontakt: Louise, Klimaavd
 * Primære datakilder: Frost
 * Sekundære datakilder: ???
 
-Mulig showstopper pga skifte til ny versjon av Frost midt i semesteret?
-
-## 6. Åpen case
+## 5. Åpen case
 
 Fritt valg, men må bruke minst én datakilde fra MET.
 
@@ -119,6 +115,7 @@ Eksempler:
 
 - Droneflyving
 - Luftkvalitet
+- Klima (Frost, KSS)
 - Vindvarsel for seiling og windsurfing
 - Bookingberedskap for høyfjellshoteller og badesteder (se på langtidsvarsel og årlig tendens)
 
