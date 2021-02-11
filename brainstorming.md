@@ -8,36 +8,18 @@ i tillegg til de som har vært brukt før.
 
 ## 1. Badetemperaturer
 
-Vise badetemperaturer basert på observasjoner og prognoser
+Bygg en app rundt badetemperaturer med både observasjoner og varsler/prognoser som hentes via Meteorologisk institutt.
 
-* Kontakt: Havvarselprosjektet v/ Martin Sætra
-* Primære datakilder: havvarsel-frost.met.no, Oceanforecast
-* Sekundære datakilder: Locationforecast, Nowcast
+* Kontakt: Havvarselprosjektet v/ Martin Lilleeng Sætra
+* Primære datakilder: havvarsel-frost.met.no, https://api.met.no (Oceanforecast)
+* Sekundære datakilder: https://api.met.no (Locationforecast og Nowcast)
 
-Hensikten med samarbeidet mellom Havvarsel-prosjektet og IN2000 er å gi studentgruppene
-tilgang på nye typer observasjoner og varsler, samt tilgang til relevante
-personer og grupper blant prosjektet sine interessenter. Prosjektet nyter godt
-av samarbeidet ved at det lages en rekke prototyper på mobilapplikasjoner som
-kan demonstrere arbeidet som gjøres i prosjektet, inspirere videre arbeid, samt
-bidra til rekruttering av masterstudenter. Emnet undervises på Institutt for
-informatikk ved Universitetet i Oslo, og Yngve Lindsjørn er foreleser. For våren
-2021 skal vi lage en case med badetemperaturer. Badetemperaturer kan hentes både
-fra ​<https://api.met.no> (varsler på Oceanforecast) og​ https://frost.met.no (observasjoner).
+Til våren vil det hentes inn "live" observasjoner fra bøyer plassert ved populære
+badesteder i Oslo og omegn, og i Bergen. Disse observasjonene kan så hentes
+via en egen Frost-server. Inntil bøyene legges ut så kan det testes med historiske observasjone, for eksempel fra i fjor sommer. Disse dataene gjør dere i stand til å lage en rekke forskjellige funksjonalitet rundt temaet badetemperaturer, ved å kombinere prognoser/varsler og observasjoner.
 
-Prosjektet Havvarsel skal innhente observasjoner fra bøyer plassert ved populære
-badesteder i Oslo og omegn, og i Bergen. Disse observasjonene kan vi så tilby
-via en egen Frost-server. Dette gjør studentene i stand til å lage
-mobilapplikasjoner som bruker varsler, observasjoner, eller en kombinasjon av
-begge. Vi ønsker også å tilgjengeliggjøre inn observasjoner som publikum sender
-inn til yr.no i samarbeid med [Reiseradioen](https://www.yr.no/nb/badetemperaturer​), 
-men da er vi avhengig av at NRK har anledning til å fasilitere dette.
-
-Førstkommende semester vil det altså være fokus på “Demonstrator III” –
-badetemperaturer (for allmennheten) i IN2000. Etterfølgende semestre ønsker vi
-derfor ha fokus på “Demonstrator I” – søk og redning (for det offentlige) og
-“Demonstrator II” – fiskefarmer (for industrien).
-
-Mulig demo av Oauth2 mot kommersielle badetemperaturer?
+Vi ønsker også å tilgjengeliggjøre observasjoner som publikum sender
+inn til yr.no i samarbeid med [Reiseradioen](https://www.yr.no/nb/badetemperaturer​). Dette er noe som kanskje blir lagt til som en ekstra datakilde på havvarsel-frost.met.no i løpet av våren, i tillegg til flere bøyer.
 
 ## 2. Farevarsler
 
