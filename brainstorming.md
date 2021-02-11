@@ -11,7 +11,7 @@ i tillegg til de som har vært brukt før.
 Bygg en app rundt badetemperaturer med både observasjoner og varsler/prognoser som hentes via Meteorologisk institutt.
 
 * Kontakt: Havvarselprosjektet v/ Martin Lilleeng Sætra
-* Primære datakilder: http://havvarsel-frost.met.no, https://api.met.no (Oceanforecast)
+* Primære datakilder: http://havvarsel-frost.met.no (under oppsetting), https://api.met.no (Oceanforecast)
 * Sekundære datakilder: https://api.met.no (Locationforecast og Nowcast)
 
 Til våren vil det bli samlet inn "live" observasjoner fra bøyer plassert ved populære
