@@ -32,12 +32,17 @@ Hente CAP-varsler fra MET og vise farenivå. Historiske varsler er tilgjengelige
 
 * Kontakt: Helen?
 * Primære datakilder: MetAlerts
-* Sekundære datakilder: Oceanforecast, Forestfireindex (levetid?)
+* Mulige sekundære datakilder:
+  * Oceanforecast (ny versjon under arbeid)
+  * Forestfireindex (skal ikke slås av før tidligst juli)
+  * Locationforecast og Nowcast
+  * Skredvarsel fra NVE (CAP-format)
 
 Mulige bruksområder:
 
-- skogbrann
-- varsel om dårlig vær
+- skogbrannfare
+- varsel om dårlig vær og snøskredfare for turgåere
+- varsel om flo og storm langs kysten (fx for båteiere og forsikringsselskaper)
 
 ## 3. "Søk til havs"
 
