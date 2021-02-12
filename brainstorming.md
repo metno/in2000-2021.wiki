@@ -28,7 +28,7 @@ inn til yr.no i samarbeid med [Reiseradioen](https://www.yr.no/nb/badetemperatur
 
 ## 2. Farevarsler
 
-Hente CAP-varsler fra MET og vise farenivå. Historiske varsler kan fremskaffes.
+Hente CAP-varsler fra MET og vise farenivå. Historiske varsler er tilgjengelige per måned fom januar 2019.
 
 * Kontakt: Helen?
 * Primære datakilder: MetAlerts
