@@ -86,7 +86,7 @@ Programvare:
 Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes på Yr.
 
 * Kontakt: Børge Moe
-* Primære datakilder: 
+* Primære datakilder: <https://test.openmaps.met.no/in2000/map/services> 
 * Sekundære datakilder: Farevarsler? Frost?
 
 Systemet leverer vektordata på mapbox format (protobuf). Krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer).
