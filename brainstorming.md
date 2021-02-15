@@ -95,7 +95,8 @@ Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verde
 
 Kilder:
 
-- <https://test.openmaps.met.no/maps/> (testserver)
+- <https://test.openmaps.met.no/in2000/map/> (testserver)
+- <https://test.openmaps.met.no/in2000/map/services> (testserver)
 - <https://gitlab.met.no/yr-maps/maps-frontend-2020/> (intern kodebase)
 
 
