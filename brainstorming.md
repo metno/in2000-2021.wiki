@@ -87,11 +87,11 @@ Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes p�
 
 * Kontakt: Børge Moe
 * Primære datakilder: <https://test.openmaps.met.no/in2000/map/services> 
-* Sekundære datakilder: Farevarsler? Frost?
+* Sekundære datakilder: Farevarsler?
 
 Systemet leverer vektordata på mapbox format (protobuf). Krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer).
 
-Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden. Kanskje også historiske lyndata fra Frost?
+Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden.
 
 Kilder:
 
