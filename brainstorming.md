@@ -102,7 +102,8 @@ Kilder:
 Mapbox:
 
  - Vector tile specification: <https://github.com/mapbox/vector-tile-spec/>
- - Native bibliotek (Android/iOS/MacOS) <https://github.com/mapbox/mapbox-gl-native>
+ - Native bibliotek for Android: <https://docs.mapbox.com/android/maps/guides/>
+   - andre OS (iOS/MacOS): <https://github.com/mapbox/mapbox-gl-native>
  - Javascript:
    - Mapbox GL <https://github.com/mapbox/mapbox-gl-js>
    - Openlayers <https://openlayers.org/>
