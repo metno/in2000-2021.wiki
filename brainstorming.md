@@ -91,7 +91,7 @@ Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes p�
 
 Systemet leverer vektordata på mapbox format (protobuf). Krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer).
 
-Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden.
+Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden. 
 
 Kilder:
 
@@ -102,12 +102,18 @@ Kilder:
 Mapbox:
 
  - Vector tile specification: <https://github.com/mapbox/vector-tile-spec/>
- - Native bibliotek for Android: <https://docs.mapbox.com/android/maps/guides/>
-   - andre OS (iOS/MacOS): <https://github.com/mapbox/mapbox-gl-native>
+ - Native bibliotek for Android og andre OS (iOS/MacOS): <https://github.com/mapbox/mapbox-gl-native>
  - Javascript:
    - Mapbox GL <https://github.com/mapbox/mapbox-gl-js>
    - Openlayers <https://openlayers.org/>
    - Leaflet <https://leafletjs.com/>
+
+Uklare punkter:
+
+  - Ser for meg ut som bakgrunnskart rendres sammen med datalog på server, er det korrekt? I så fall må alle bruke samme bakgrunnskart?
+  - Usikker på hvor grensen går mellom dokumentasjon av API og bruk at Mapbox sine servere. Hva er prismodellen til MapBox? Dersom de ikke bruker deres bakgrunnskart trenger de ikke konto der? Vet det er noen begrensninger i trafikk for free tier, men var noen som brukte det i fjor.
+  - Hvordan er det å integrere kartene med andre data, som fx plotting av POI? Tror ikke det er noen som har brukt OpenLayers eller Leaflet tidligere, men var noen som brukte OSM (Open Sea Maps).
+  - Får vi til nowcast nedbørskart?
 
 ## X. ~~Klima~~
 
