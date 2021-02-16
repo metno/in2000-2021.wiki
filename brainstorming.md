@@ -79,19 +79,22 @@ Eksempel:
 Programvare:
 
 - ncdump
-
+- fimex
 
 ## 4. Vektorkart
 
-Lage kart basert på Børges nye prototype, som etterhvert er tenkt å brukes på Yr.
+Vær med å teste ny kartløsning for Yr! MET holder på å lage en prototype for vektorkart,
+og dere skal lage en klient for denne. Det finnes har mange mulige datakilder, for eksempel:
+
+- temperatur, vind og nedbør i timesoppløsning for Norden
+- temperatur, vind og nedbør i 6-timesoppløsning for hele verden
+- nedbørsskyer i tilnærmet sanntid (nåvarsel)
 
 * Kontakt: Børge Moe
 * Primære datakilder: <https://test.openmaps.met.no/in2000/map/services> 
 * Sekundære datakilder: Farevarsler?
 
-Systemet leverer vektordata på mapbox format (protobuf). Krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer).
-
-Foreløpig kun temperatur for Norden, mulig med senere utvidelser, fx hele verden. 
+Kartserveren leverer vektordata på mapbox format (protobuf) samt json metadata. Klienten kan bruke Javascript eller native Mapbox-bibliotek under Kotlin. Teamene kan selv velge bakgrunnskart (vi anbefaler OpenStreetMap) og må rendre datalagene oppå dette. Dette krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer), se dokumentasjon.
 
 Kilder:
 
@@ -107,13 +110,6 @@ Mapbox:
    - Mapbox GL <https://github.com/mapbox/mapbox-gl-js>
    - Openlayers <https://openlayers.org/>
    - Leaflet <https://leafletjs.com/>
-
-Uklare punkter:
-
-  - Ser for meg ut som bakgrunnskart rendres sammen med datalog på server, er det korrekt? I så fall må alle bruke samme bakgrunnskart?
-  - Usikker på hvor grensen går mellom dokumentasjon av API og bruk at Mapbox sine servere. Hva er prismodellen til MapBox? Dersom de ikke bruker deres bakgrunnskart trenger de ikke konto der? Vet det er noen begrensninger i trafikk for free tier, men var noen som brukte det i fjor.
-  - Hvordan er det å integrere kartene med andre data, som fx plotting av POI? Tror ikke det er noen som har brukt OpenLayers eller Leaflet tidligere, men var noen som brukte OSM (Open Sea Maps).
-  - Får vi til nowcast nedbørskart?
 
 ## X. ~~Klima~~
 
