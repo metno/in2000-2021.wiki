@@ -100,8 +100,8 @@ Et problem med de fleste GEO standarder er at de oftest bare støtter tre dimens
 
 Under https://test.openmaps.met.no/in2000/map/services urlen finner dere urler på formen parameter_navn/referansetid/tidsskritt.
   - Parameternavn: eks air_temperature_2m
-  - Referansetid format YYYYMMDDThhmmss (UTC), feks 20210223T060000. 
-  - Tidsskritt er på formen NNN, feks 001. (Vurderer å bruke YYYYYMMDDThhmmss som format) 
+  - Referansetid format YYYYMMDDThhmmss (UTC), eks 20210223T060000. 
+  - Tidsskritt er på formen NNN, eks 001. (Vurderer å bruke YYYYYMMDDThhmmss som format) 
 
 Man kan få mer metadata for hver enkelt endpunkt, i json, ved å bruke urlene der får fra https://test.openmaps.met.no/in2000/map/services.
 For øyeblikket så støttes bare projeksjonen web-mercator.
