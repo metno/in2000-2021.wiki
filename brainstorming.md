@@ -108,10 +108,14 @@ For øyeblikket så støttes bare projeksjonen web-mercator.
 
 
 En vektor-tile hentes med 'parameter_navn/referansetid/tidsskritt/tiles/z/x/y.pbf. Dette vil returnere en vectortile.
-Hvor:
+Hvor z/x/y er tile koordinater:
   - z zoom-nivå
-  - x lengde i meter (web-mercator)
-  - y lengde i meter (web-mercator)
+  - x lengde
+  - y bredde 
+
+https://www.maptiler.com/google-maps-coordinates-tile-bounds-projection/
+https://docs.microsoft.com/en-us/azure/azure-maps/zoom-levels-and-tile-grid?tabs=csharp
+
 
 
 Zoom-nivå og posisjon håndteres ofte av biblioteket dere bruker, feks mapbox-gl-native.
