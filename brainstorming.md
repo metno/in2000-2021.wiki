@@ -91,10 +91,24 @@ og dere skal lage en klient for denne. Det finnes har mange mulige datakilder, f
 - nedbørsskyer i tilnærmet sanntid (nåvarsel)
 
 * Kontakt: Børge Moe
-* Primære datakilder: <https://test.openmaps.met.no/in2000/map/services> 
+* Primære datakilder: <https://test.openmaps.met.no/in2000/map/services> (metadata i json)
 * Sekundære datakilder: Farevarsler?
 
 Kartserveren leverer vektordata på mapbox format (protobuf) samt json metadata. Klienten kan bruke Javascript eller native Mapbox-bibliotek under Kotlin. Teamene kan selv velge bakgrunnskart (vi anbefaler OpenStreetMap) og må rendre datalagene oppå dette. Dette krever noe kjennskap til forskjellige kartprojeksjoner og forskjell på inner/outer polygon (hvilken vei de roterer), se dokumentasjon.
+
+Et problem med de fleste GEO standarder er at de oftest bare støtter tre dimensjoner lengde, bredde og høyde over havet. Dette gjelder også mapbox formatene. I meteorologi trenger vi minst en dimmensjon til, tid. For øyeblikket er dette løst ved at vi har egne vektor-tiles for hvert tidsskritt.
+
+Under https://test.openmaps.met.no/in2000/map/services urlen finner dere urler på formen parameter_navn/referansetid/tidsskritt.
+  - Parameternavn: eks air_temperature_2m
+  - Referansetid format YYYYMMDDThhmmss (UTC)
+  - Tidsskritt er på formen 001 (Vurderer å bruke YYYYYMMDDThhmmss som format) 
+
+Man kan få mer metadata for hver enkelt endpunkt, i json, ved å bruke urlene der får fra https://test.openmaps.met.no/in2000/map/services.
+
+En vektor-tile hentes med 'parameter_navn/referansetid/tidsskritt/tiles/z/x/y.pbf
+Hvor:
+  - z er zoom-nivå
+  - x 
 
 Kilder:
 
