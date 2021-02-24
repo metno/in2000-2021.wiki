@@ -2,11 +2,11 @@
 
 **Dokumentet er foreldet! Ikke legg inn mer tekst her, det vil ikke bli lest.**
 
-Her kan vi legge inn nye ideer til cases for mobilapper til 
+~Her kan vi legge inn nye ideer til cases for mobilapper til 
 [IN2000](https://www.uio.no/studier/emner/matnat/ifi/IN2000/),
-i tillegg til de som har vært brukt før.
+i tillegg til de som har vært brukt før.~
 
-**Beskrivelser må være ferdige innen fredag 12/2.**
+**~Beskrivelser må være ferdige innen fredag 12/2.~ Fristen er utløpt.**
 
 ## 1. Badetemperaturer
 
