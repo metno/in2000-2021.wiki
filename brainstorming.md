@@ -1,6 +1,6 @@
 # Drodling om mulige cases
 
-** Dokumentet er foreldet! Ikke legg inn mer tekst her, det vil ikke bli lest.**
+**Dokumentet er foreldet! Ikke legg inn mer tekst her, det vil ikke bli lest.**
 
 Her kan vi legge inn nye ideer til cases for mobilapper til 
 [IN2000](https://www.uio.no/studier/emner/matnat/ifi/IN2000/),
