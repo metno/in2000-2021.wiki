@@ -1,4 +1,4 @@
-# Drodling om mulige cases
+# ~Drodling om mulige cases~
 
 **Dokumentet er foreldet! Ikke legg inn mer tekst her, det vil ikke bli lest.**
 
